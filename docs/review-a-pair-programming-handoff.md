@@ -17,3 +17,9 @@ Keep the expected value and actual value beside that input so the next driver ca
 The navigator records the current symbol and count before a symbol changes. The driver predicts both values afterward.
 
 Confirm the old count is emitted before the next run starts at one.
+
+## Review the staged patch
+
+Run `git diff --cached` together and explain each hunk in terms of a tested case.
+
+Move unrelated experiments out of the proposed change. Both partners should know what will be committed.
