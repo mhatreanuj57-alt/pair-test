@@ -23,3 +23,9 @@ Confirm the old count is emitted before the next run starts at one.
 Run `git diff --cached` together and explain each hunk in terms of a tested case.
 
 Move unrelated experiments out of the proposed change. Both partners should know what will be committed.
+
+## Record remaining decisions
+
+Write one unresolved question and name the example it affects before ending the session.
+
+For example, literal digits make a count ambiguous. Leave that question open unless the pair agreed on an encoding.
