@@ -17,3 +17,9 @@ An empty string produces an empty string. Add that example before accessing the 
 Try abba before implementing a frequency table.
 
 Expect a1b2a1. The two runs of a must stay separate, which rules out a global histogram.
+
+## Swap roles at a boundary
+
+Hand the keyboard over after the first change of character works. Ask the new driver to trace aaaa.
+
+Expect a4. If there is no output, the implementation only emits on changes and needs a final flush.
