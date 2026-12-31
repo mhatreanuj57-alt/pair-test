@@ -11,3 +11,9 @@ The incoming driver should reproduce that result from the same revision before c
 Reduce a failing example together until removing one more character changes the failure.
 
 Keep the expected value and actual value beside that input so the next driver can check the same boundary.
+
+## Trace one state transition
+
+The navigator records the current symbol and count before a symbol changes. The driver predicts both values afterward.
+
+Confirm the old count is emitted before the next run starts at one.
